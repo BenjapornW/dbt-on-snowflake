@@ -4,7 +4,8 @@ An end-to-end analytics engineering project built natively inside **Snowflake Wo
 
 This project transforms raw, unstandardized ball-by-ball T20 cricket scoring data (localized for Australia's **Big Bash League**) into a tested **Batting Leaderboard** refreshed nightly via a Snowflake Task.
 
-![dbt Lineage DAG](img/DAG_Cricket.png)
+![pipeline](img/pipeline.svg)
+
 ---
 
 ## 🏗️ Data Pipeline & Architecture
@@ -50,7 +51,7 @@ cricket_dbt/
 └── tests/
     └── ...                          # Singular SQL test validating business rules
 ```
-
+![dbt Lineage DAG](img/DAG_Cricket.png)
 ---
 
 ## 🚀 How to Run & Reproduce
