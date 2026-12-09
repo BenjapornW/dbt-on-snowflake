@@ -95,4 +95,4 @@ dbt build --target dev
 ---
 
 ## 🙌 Acknowledgments
-Adapted from Deepti Agrawal's tutorial: [*Build a dbt Project from Zero Inside Snowflake: Step-by-Step*](https://www.youtube.com/watch?v=U6aLYDri1Qs) (`deept-agl/dbt-on-snowflake`).
+Adapted from Deepti Agrawal's tutorial: (`deept-agl/dbt-on-snowflake`).
