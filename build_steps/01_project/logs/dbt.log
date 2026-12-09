@@ -1,0 +1,51 @@
+
+
+============================== 18:51:46.395114 | 24da7a89-2e13-4de6-a611-4c5362cbdc91 ==============================
+[0m18:51:46.395114 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m18:51:46.395722 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/tmp/dbt/logs', 'version_check': 'True', 'profiles_dir': '/tmp/dbt_effective_profiles_uh02buit', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'invocation_command': 'dbt ', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m18:51:46.525240 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m18:51:46.586126 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m18:51:47.013801 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m18:51:47.014691 [info ] [Dummy-1   ]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m18:51:47.605488 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.cricket_dbt.marts
+- models.cricket_dbt.staging
+- seeds.cricket_dbt
+[0m18:51:47.638171 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m18:51:47.639435 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m18:51:47.662969 [info ] [Dummy-1   ]: Found 474 macros
+[0m18:51:47.664089 [warn ] [Dummy-1   ]: Nothing to do. Try checking your model configs and model specification args
+[0m18:51:47.664559 [debug] [Dummy-1   ]: Command end result
+[0m18:51:47.679064 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m18:51:47.680200 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m18:51:47.682519 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m18:51:47.683615 [debug] [Dummy-1   ]: Resource report: {"command_name": "compile", "command_success": true, "command_wall_clock_time": 1.3401457, "process_in_blocks": "0", "process_kernel_time": 0.49, "process_mem_max_rss": "408204", "process_out_blocks": "0", "process_user_time": 3.33}
+[0m18:51:47.683999 [debug] [Dummy-1   ]: Command `cli compile` succeeded at 18:51:47.683859 after 1.34 seconds
+[0m18:51:47.684349 [debug] [Dummy-1   ]: Flushing usage events
+
+
+============================== 19:44:16.466556 | 5009e3b1-92ff-4e83-afa6-2365a29fccd5 ==============================
+[0m19:44:16.466556 [info ] [Dummy-1   ]: Running with dbt=1.9.4
+[0m19:44:16.467228 [debug] [Dummy-1   ]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/tmp/dbt_effective_profiles_wvljjtmu', 'debug': 'False', 'fail_fast': 'False', 'log_path': '/tmp/dbt/logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'invocation_command': 'dbt ', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'False'}
+[0m19:44:16.601988 [info ] [Dummy-1   ]: State adapter: dbt-state v0.0.0 is disabled
+[0m19:44:16.665672 [info ] [Dummy-1   ]: Registered adapter: snowflake=1.9.2
+[0m19:44:17.101446 [debug] [Dummy-1   ]: checksum: 53ed91fada2233efb98368d1716b44ab532c83a9c293cf1890b7905d5b45fb25, vars: {}, profile: , target: dev, version: 1.9.4
+[0m19:44:17.245985 [debug] [Dummy-1   ]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:44:17.246435 [debug] [Dummy-1   ]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:44:17.247172 [warn ] [Dummy-1   ]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.cricket_dbt.staging
+- models.cricket_dbt.marts
+- seeds.cricket_dbt
+[0m19:44:17.338102 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:44:17.339761 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:44:17.366642 [info ] [Dummy-1   ]: Found 474 macros
+[0m19:44:17.367925 [warn ] [Dummy-1   ]: Nothing to do. Try checking your model configs and model specification args
+[0m19:44:17.369425 [debug] [Dummy-1   ]: Command end result
+[0m19:44:17.384805 [debug] [Dummy-1   ]: Wrote artifact WritableManifest to /tmp/dbt/target/manifest.json
+[0m19:44:17.386391 [debug] [Dummy-1   ]: Wrote artifact SemanticManifest to /tmp/dbt/target/semantic_manifest.json
+[0m19:44:17.388875 [debug] [Dummy-1   ]: Wrote artifact RunExecutionResult to /tmp/dbt/target/run_results.json
+[0m19:44:17.390209 [debug] [Dummy-1   ]: Resource report: {"command_name": "compile", "command_success": true, "command_wall_clock_time": 0.97780275, "process_in_blocks": "0", "process_kernel_time": 0.64, "process_mem_max_rss": "415780", "process_out_blocks": "0", "process_user_time": 2.82}
+[0m19:44:17.390641 [debug] [Dummy-1   ]: Command `cli compile` succeeded at 19:44:17.390489 after 0.98 seconds
+[0m19:44:17.391027 [debug] [Dummy-1   ]: Flushing usage events

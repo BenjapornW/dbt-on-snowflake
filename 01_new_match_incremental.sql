@@ -10,9 +10,9 @@ USE SCHEMA LEAGUE_DB.RAW;
 -- 1. Before: how many balls does dbt's fact table have?
 SELECT COUNT(*) AS BALLS_IN_FACT, MAX(BALL_TS) AS LATEST_BALL FROM LEAGUE_DB.DEV.FCT_BALLS;   -- 6,720
 
--- 2. Match 29: the final, played today. Blazers (1) v Mariners (2).
+-- 2. Match 29: the final, played today. Melbourne Stars (1) v Sydney Sixers (2).
 INSERT INTO MATCHES (MATCH_ID, MATCH_DATE, HOME_TEAM_ID, AWAY_TEAM_ID, VENUE_CITY)
-VALUES (29, CURRENT_DATE(), 1, 2, 'Bengaluru');
+VALUES (29, CURRENT_DATE(), 1, 2, 'Melbourne');
 
 CREATE OR REPLACE TEMPORARY TABLE TMP_FINAL_SLOTS AS
 WITH SLOTS AS (

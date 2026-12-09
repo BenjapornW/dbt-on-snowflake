@@ -15,18 +15,18 @@ USE WAREHOUSE LEAGUE_WH;
 USE SCHEMA LEAGUE_DB.RAW;
 
 -- ---------------------------------------------------------------------
--- 1. Teams (fictional names)
+-- 1. Teams (Australian Cricket / Big Bash League teams)
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE TABLE TEAMS (TEAM_ID NUMBER, TEAM_NAME STRING, HOME_CITY STRING);
 INSERT INTO TEAMS VALUES
-  (1, 'Bengaluru Blazers', 'Bengaluru'),
-  (2, 'Mumbai Mariners',   'Mumbai'),
-  (3, 'Delhi Falcons',     'Delhi'),
-  (4, 'Chennai Cyclones',  'Chennai'),
-  (5, 'Kolkata Comets',    'Kolkata'),
-  (6, 'Pune Pythons',      'Pune'),
-  (7, 'Jaipur Jaguars',    'Jaipur'),
-  (8, 'Hyderabad Hawks',   'Hyderabad');
+  (1, 'Melbourne Stars',      'Melbourne'),
+  (2, 'Sydney Sixers',        'Sydney'),
+  (3, 'Brisbane Heat',        'Brisbane'),
+  (4, 'Perth Scorchers',      'Perth'),
+  (5, 'Adelaide Strikers',    'Adelaide'),
+  (6, 'Hobart Hurricanes',    'Hobart'),
+  (7, 'Melbourne Renegades',  'Melbourne'),
+  (8, 'Sydney Thunder',       'Sydney');
 
 -- ---------------------------------------------------------------------
 -- 2. Players: 11 per team. PLAYER_ID = team * 100 + shirt slot (101..111, 201..211 ...)
